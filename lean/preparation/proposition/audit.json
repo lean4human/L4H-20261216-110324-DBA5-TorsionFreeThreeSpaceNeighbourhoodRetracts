@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty subset satisfies the claim.",
+      "clause": "subset",
+      "conclusion": "The conclusion is about the smaller set.",
+      "definitions": "Both carry the subspace topology of three-space.",
+      "dependencies": "Uses sets in a Euclidean space of Mathlib.",
+      "hypotheses": "The subset is contained in the neighbourhood.",
+      "nonvacuity": "Every regular neighbourhood supplies an instance.",
+      "quantifiers": "Universal over the subset and the neighbourhood.",
+      "scope_and_credit": "The page speaks of the subset of three-space.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The planar and higher cases are separate rows.",
+      "clause": "dimension",
+      "conclusion": "The claim is three-dimensional.",
+      "definitions": "Three-space is read as in the problem row above.",
+      "dependencies": "Uses the Euclidean space instance for three coordinates.",
+      "hypotheses": "No other dimension enters this row.",
+      "nonvacuity": "Open subsets of three-space are abundant.",
+      "quantifiers": "The dimension is fixed to three in this row.",
+      "scope_and_credit": "The page names three-space in this sentence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality of the two sets is allowed.",
+      "clause": "contains",
+      "conclusion": "It makes the retraction equation well formed.",
+      "definitions": "Containment of sets inside the ambient Euclidean space.",
+      "dependencies": "Uses set containment as defined in Mathlib.",
+      "hypotheses": "The subset lies in the neighbourhood.",
+      "nonvacuity": "A regular neighbourhood contains the set in its interior.",
+      "quantifiers": "This is a hypothesis relating the two sets.",
+      "scope_and_credit": "The page says that the set has a neighbourhood.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The whole space is allowed as the neighbourhood.",
+      "clause": "open",
+      "conclusion": "It gives an open connected component at the basepoint.",
+      "definitions": "Openness is taken in the ambient Euclidean space.",
+      "dependencies": "Uses the topology of the Euclidean space.",
+      "hypotheses": "The neighbourhood is required to be open.",
+      "nonvacuity": "The interior of a regular neighbourhood is open.",
+      "quantifiers": "This is a hypothesis on the neighbourhood.",
+      "scope_and_credit": "The row explains that the interior supplies this.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity map works when the sets agree.",
+      "clause": "retract",
+      "conclusion": "It splits the inclusion on fundamental groups.",
+      "definitions": "A continuous map that is the identity on the subset.",
+      "dependencies": "Uses the continuous maps of the pinned Mathlib.",
+      "hypotheses": "Only continuity and the identity condition.",
+      "nonvacuity": "A regular neighbourhood retracts to the set.",
+      "quantifiers": "Existential over continuous retractions.",
+      "scope_and_credit": "The row records this as its own strengthening.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The exponent one gives the identity directly.",
+      "clause": "negative",
+      "conclusion": "The element of the fundamental group is the identity.",
+      "definitions": "Torsion-freeness written as a vanishing conclusion.",
+      "dependencies": "Uses the fundamental group and group powers.",
+      "hypotheses": "Positive exponent and the power being the identity.",
+      "nonvacuity": "Fundamental groups of such sets can be large and torsion-free.",
+      "quantifiers": "Universal over basepoints, elements and exponents.",
+      "scope_and_credit": "The negative answer and the open-set theorem are credited to Kohan beside the page.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "034400ec90240031677e2c0cb93eac8b305e39833f1c851d7d6ecd958fcd9b09",
+  "repository": "lean4human/L4H-20261216-110324-DBA5-TorsionFreeThreeSpaceNeighbourhoodRetracts",
+  "reviewer_operation": "site-review-g9EpbRvnUBONuMCmfhgPKzNhFY-7pnyEpsxKFj_7sqE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed sentence gives a negative answer under a regularity assumption on the subset. The target states the conclusion under a weaker assumption, a continuous retraction from an open neighbourhood, and the row discloses the strengthening, so the printed case is contained in it and nothing of the printed claim is lost.",
+  "source_digest": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae",
+  "target_id": "proposition"
+}
