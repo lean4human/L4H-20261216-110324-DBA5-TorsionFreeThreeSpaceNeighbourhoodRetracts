@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "d73e973fb59e9eec0b690e71a2e2c0decf3431f35a31f90ae0f2a9d43811f2cf",
-      "source": {
-        "revision": "b5aa1be4da4f3f785b127c5e70fbf2a2b9d18383",
-        "path": "README.md",
-        "sha256": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae",
-        "authors": [
-          "Open Problem Garden (rybu)",
-          "Moishe Kohan"
-        ],
-        "locator": "Open Problem Garden, node 37151, Discussion, regular neighbourhood",
-        "prior_credit": "The Garden assumes a regular neighbourhood with smooth boundary. We state a stronger form using only the retraction and the open-set theorem explained by Moishe Kohan."
-      },
       "reading": {
         "en": {
           "statement": "If $S\\subseteq\\mathbb R^3$ is a retract of an open neighbourhood $U$, then $\\pi_1(S,x)$ is torsion-free at every $x\\in S$.",
@@ -36,7 +23,44 @@
           "title": "三维空间中邻域收缩核的基本群无扭",
           "value": "收缩映射在基本群上给出左逆。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The open set may be disconnected. Its component at the basepoint is open and contains all relevant loops and homotopies. The empty set contributes no basepoint.",
+        "correspondence": {
+          "conclusion": "Inclusion induces a group injection because the retraction induces a left inverse. A finite-order element maps to the identity by the open-set theorem, hence is the identity.",
+          "correspondence": "The inclusion of S into U uses h. The pointwise retraction identity is expressed on S, so each basepoint is fixed.",
+          "definitions": "The subtype carries the subspace topology. FundamentalGroup S x uses loops based at x modulo homotopy relative to the endpoints.",
+          "hypotheses": "A regular neighbourhood N is understood to contain the set in its interior and deformation retract onto it. Restrict the final retraction to the open interior of N. This gives the displayed continuous map fixing every point of the set.",
+          "reviewer": "site-review-g9EpbRvnUBONuMCmfhgPKzNhFY-7pnyEpsxKFj_7sqE",
+          "scope": "This is an explicit strengthening. Smoothness of the boundary and regularity of the neighbourhood are sufficient to use the stated case under the usual deformation retract convention. The Lean antecedent uses only the resulting open neighbourhood retraction. No converse is asserted.",
+          "source_statement": "If $S\\subseteq\\mathbb R^3$ is a retract of an open neighbourhood $U$, then $\\pi_1(S,x)$ is torsion-free at every $x\\in S$."
+        },
+        "dependencies": "Mathlib fundamental groups of pointed subspaces of finite-dimensional real Euclidean space. Continuous maps express the retraction.",
+        "domains": "Use a continuous retraction from an open subset containing the given set. A regular neighbourhood with smooth boundary supplies this by restricting its retraction to its interior.",
+        "evidence": {
+          "audit_sha256": "284dc173ea24075045f479a9b3dc13020803feafbf99bcba9e0fee40a7f9db21",
+          "owner_pull_request": 1,
+          "proposal_sha256": "034400ec90240031677e2c0cb93eac8b305e39833f1c851d7d6ecd958fcd9b09"
+        },
+        "nonvacuity": "Any open ball is a retract of itself. A circle is a retract of an open tubular neighbourhood.",
+        "preparer": "site-publication-b5aa1be4da4f3f785b127c5e70fbf2a2b9d18383",
+        "reviewer": "site-review-g9EpbRvnUBONuMCmfhgPKzNhFY-7pnyEpsxKFj_7sqE",
+        "source_sha256": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae",
+        "target_digest": "d73e973fb59e9eec0b690e71a2e2c0decf3431f35a31f90ae0f2a9d43811f2cf"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Moishe Kohan"
+        ],
+        "locator": "Open Problem Garden, node 37151, Discussion, regular neighbourhood",
+        "path": "README.md",
+        "prior_credit": "The Garden assumes a regular neighbourhood with smooth boundary. We state a stronger form using only the retraction and the open-set theorem explained by Moishe Kohan.",
+        "revision": "b5aa1be4da4f3f785b127c5e70fbf2a2b9d18383",
+        "sha256": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae"
+      },
+      "state": "ready",
+      "target_digest": "d73e973fb59e9eec0b690e71a2e2c0decf3431f35a31f90ae0f2a9d43811f2cf"
     }
   }
 }
