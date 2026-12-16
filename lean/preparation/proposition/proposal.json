@@ -1,0 +1,106 @@
+{
+  "clauses": [
+    {
+      "excerpt": "subset",
+      "id": "subset",
+      "lean_fragment": "S U : Set Ambient37151",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\mathbb R^3",
+      "id": "dimension",
+      "lean_fragment": "EuclideanSpace ℝ (Fin 3)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "neighbourhood",
+      "id": "contains",
+      "lean_fragment": "h : S ⊆ U",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "neighbourhood",
+      "id": "open",
+      "lean_fragment": "IsOpen U",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "regular neighbourhood",
+      "id": "retract",
+      "lean_fragment": "∃ r : C(U,S), ∀ x : S, r ⟨x.val, h x.property⟩ = x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "answer is negative",
+      "id": "negative",
+      "lean_fragment": "0 < n → g ^ n = 1 → g = 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-b5aa1be4da4f3f785b127c5e70fbf2a2b9d18383",
+  "reading": {
+    "en": {
+      "contribution": "A retraction gives a left inverse on fundamental groups.",
+      "credit": "The Garden assumes a regular neighbourhood with smooth boundary. We state a stronger form using only the retraction and the open-set theorem explained by Moishe Kohan.",
+      "motivation": "Only the retraction is needed to pass torsion-freeness from an open set to the subset.",
+      "statement": "If $S\\subseteq\\mathbb R^3$ is a retract of an open neighbourhood $U$, then $\\pi_1(S,x)$ is torsion-free at every $x\\in S$.",
+      "title": "Torsion-free fundamental groups of neighbourhood retracts in three-space"
+    },
+    "zh": {
+      "contribution": "收缩映射在基本群上给出左逆。",
+      "credit": "题库假设存在有光滑边界的正则邻域。这里根据 Moishe Kohan 说明的开集定理，只保留邻域收缩这一条件，给出较强的结论。",
+      "motivation": "只需收缩映射即可将开集的无扭性传给这个子集。",
+      "statement": "若 $S\\subseteq\\mathbb R^3$ 是其某个开邻域 $U$ 的收缩核，则每个 $x\\in S$ 处的基本群 $\\pi_1(S,x)$ 都无扭。",
+      "title": "三维空间中邻域收缩核的基本群无扭"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-110324-DBA5-TorsionFreeThreeSpaceNeighbourhoodRetracts",
+  "review_scope": {
+    "boundary_cases": "The open set may be disconnected. Its component at the basepoint is open and contains all relevant loops and homotopies. The empty set contributes no basepoint.",
+    "correspondence": {
+      "conclusion": "Inclusion induces a group injection because the retraction induces a left inverse. A finite-order element maps to the identity by the open-set theorem, hence is the identity.",
+      "correspondence": "The inclusion of S into U uses h. The pointwise retraction identity is expressed on S, so each basepoint is fixed.",
+      "definitions": "The subtype carries the subspace topology. FundamentalGroup S x uses loops based at x modulo homotopy relative to the endpoints.",
+      "hypotheses": "A regular neighbourhood N is understood to contain the set in its interior and deformation retract onto it. Restrict the final retraction to the open interior of N. This gives the displayed continuous map fixing every point of the set.",
+      "reviewer": "site-review-g9EpbRvnUBONuMCmfhgPKzNhFY-7pnyEpsxKFj_7sqE",
+      "scope": "This is an explicit strengthening. Smoothness of the boundary and regularity of the neighbourhood are sufficient to use the stated case under the usual deformation retract convention. The Lean antecedent uses only the resulting open neighbourhood retraction. No converse is asserted.",
+      "source_statement": "If $S\\subseteq\\mathbb R^3$ is a retract of an open neighbourhood $U$, then $\\pi_1(S,x)$ is torsion-free at every $x\\in S$."
+    },
+    "dependencies": "Mathlib fundamental groups of pointed subspaces of finite-dimensional real Euclidean space. Continuous maps express the retraction.",
+    "domains": "Use a continuous retraction from an open subset containing the given set. A regular neighbourhood with smooth boundary supplies this by restricting its retraction to its interior.",
+    "nonvacuity": "Any open ball is a retract of itself. A circle is a retract of an open tubular neighbourhood.",
+    "preparer": "site-publication-b5aa1be4da4f3f785b127c5e70fbf2a2b9d18383",
+    "reviewer": "site-review-g9EpbRvnUBONuMCmfhgPKzNhFY-7pnyEpsxKFj_7sqE",
+    "source_sha256": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae",
+    "target_digest": "d73e973fb59e9eec0b690e71a2e2c0decf3431f35a31f90ae0f2a9d43811f2cf"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Problem Garden (rybu)",
+      "Moishe Kohan"
+    ],
+    "locator": "Open Problem Garden, node 37151, Discussion, regular neighbourhood",
+    "path": "README.md",
+    "prior_credit": "The Garden assumes a regular neighbourhood with smooth boundary. We state a stronger form using only the retraction and the open-set theorem explained by Moishe Kohan.",
+    "revision": "b5aa1be4da4f3f785b127c5e70fbf2a2b9d18383",
+    "sha256": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae"
+  },
+  "source_digest": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae",
+  "sources": {
+    "README.md": {
+      "sha256": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup\nimport Mathlib.Analysis.InnerProductSpace.PiL2\n\nabbrev Ambient37151 := EuclideanSpace ℝ (Fin 3)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (S U : Set Ambient37151) (h : S ⊆ U), IsOpen U →\n    (∃ r : C(U,S), ∀ x : S, r ⟨x.val, h x.property⟩ = x) →\n    ∀ (x : S) (g : FundamentalGroup S x) (n : ℕ),\n      0 < n → g ^ n = 1 → g = 1",
+    "state": "preparing",
+    "target_digest": "d73e973fb59e9eec0b690e71a2e2c0decf3431f35a31f90ae0f2a9d43811f2cf"
+  },
+  "target_id": "proposition"
+}
