@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110324-DBA5-TorsionFreeThreeSpaceNeighbourhoodRetracts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d73e973fb59e9eec0b690e71a2e2c0decf3431f35a31f90ae0f2a9d43811f2cf",
+      "source": {
+        "revision": "b5aa1be4da4f3f785b127c5e70fbf2a2b9d18383",
+        "path": "README.md",
+        "sha256": "533bdbba71c75e21416d9935d98b5ae7db726c4dce66e17d9f3d9ce044e9b5ae",
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Moishe Kohan"
+        ],
+        "locator": "Open Problem Garden, node 37151, Discussion, regular neighbourhood",
+        "prior_credit": "The Garden assumes a regular neighbourhood with smooth boundary. We state a stronger form using only the retraction and the open-set theorem explained by Moishe Kohan."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $S\\subseteq\\mathbb R^3$ is a retract of an open neighbourhood $U$, then $\\pi_1(S,x)$ is torsion-free at every $x\\in S$.",
+          "title": "Torsion-free fundamental groups of neighbourhood retracts in three-space",
+          "value": "A retraction gives a left inverse on fundamental groups."
+        },
+        "zh": {
+          "statement": "若 $S\\subseteq\\mathbb R^3$ 是其某个开邻域 $U$ 的收缩核，则每个 $x\\in S$ 处的基本群 $\\pi_1(S,x)$ 都无扭。",
+          "title": "三维空间中邻域收缩核的基本群无扭",
+          "value": "收缩映射在基本群上给出左逆。"
+        }
+      }
+    }
+  }
 }
